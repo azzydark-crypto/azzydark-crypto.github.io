@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "AzzyDark",
+            "address": "https://azzy-anisette-v3-server.onrender.com/"
+        }
+    ]
+}
